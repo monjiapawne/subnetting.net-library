@@ -1,4 +1,8 @@
-# README
+# subnetting.net
+
+I've taken a few cracks at wrapping a CLI tool around subnetting.net-a site I love. This one is OOP heavy (possibly to a fault). It also gave me the chance to learn about ASP.NET, which was fun.
+
+I wouldn't consider it fully complete, but it's definitely playable.
 
 ## Install
 
@@ -8,10 +12,9 @@ pip install -e .
 subnetting
 ```
 
-# Blog
+## Blog (notes)
 
-
-## Login
+### Login
 
 This was a bit more tedious mainly because of my lack knowledge of ASP.NET's framework.
 
